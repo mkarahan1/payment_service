@@ -1,26 +1,29 @@
-## Setup
-1. Clone the repository or download the source.
-2. Create a virtual environment: `python3 -m venv venv`.
-3. Activate it: `source venv/bin/activate` (Unix/Mac) or `venv\Scripts\activate` (Windows).
-4. Install dependencies: `pip install -r requirements.txt`.
-5. Run the server: `uvicorn payment_service.app:app --reload`.
-
 # payment_service
 
 A FastAPI-based payment service.
 
-## Installation
+## Setup & Installation
 
-```sh
-git clone https://github.com/yourusername/payment_service.git
-cd payment_service
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
+1. Clone the repository:
+    ```sh
+    git clone https://github.com/yourusername/payment_service.git
+    cd payment_service
+    ```
+2. Create a virtual environment:
+    ```sh
+    python3 -m venv venv
+    ```
+3. Activate the environment:
+    - Unix/Mac: `source venv/bin/activate`
+    - Windows: `venv\Scripts\activate`
+4. Install dependencies:
+    ```sh
+    pip install -r requirements.txt
+    ```
 
 ## Usage
 
+Start the FastAPI server:
 ```sh
 uvicorn payment_service.app:app --reload
 ```
@@ -30,3 +33,8 @@ uvicorn payment_service.app:app --reload
 ```sh
 pytest
 ```
+
+## Features
+
+- Process payments (`POST /payments`)
+- Retrieve transactions (`GET /transactions/{account_id}`)
