@@ -5,13 +5,28 @@
 4. Install dependencies: `pip install -r requirements.txt`.
 5. Run the server: `uvicorn payment_service.app:app --reload`.
 
-payment_service/         ← project root
-├── payment_service/     ← the Python package containing your application code
-│   ├── __init__.py      
-│   ├── models.py        ← defines the Pydantic data models: PaymentRequest and Transaction
-│   ├── database.py      ← implements the in-memory database (accounts, transactions) and validation logic
-│   └── app.py           ← sets up the FastAPI application, dependency for API key auth, and API endpoints
-├── tests/               ← contains your automated tests
-│   └── test_app.py      ← uses pytest and FastAPI’s TestClient to test success and failure scenarios
-├── venv/                ← virtual environment, holding installed Python packages
+# payment_service
 
+A FastAPI-based payment service.
+
+## Installation
+
+```sh
+git clone https://github.com/yourusername/payment_service.git
+cd payment_service
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Usage
+
+```sh
+uvicorn payment_service.app:app --reload
+```
+
+## Running Tests
+
+```sh
+pytest
+```
